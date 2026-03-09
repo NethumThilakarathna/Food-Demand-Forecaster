@@ -1,0 +1,6 @@
+Date,Restaurant,Item,Holiday,Rain (mm),Temp (°C),ML Prediction,Rule Factor,Final Forecast
+2025-04-13,Colombo Diner,Rice & Curry,Sinhala & Tamil New Year,0,31,108.0,1.3,140
+2025-04-13,Colombo Diner,Kottu,Sinhala & Tamil New Year,0,31,80.1,1.25,100
+2025-05-12,Kandy Kitchen,Devilled Chicken,Vesak Full Moon,0,29,46.5,0.4,19
+2025-12-25,Negombo Sea Bites,Lamprais,Christmas,0,29,35.9,1.84,66
+2025-08-15,Galle Road Eats,Fish Curry,None,20,27,42.8,0.82,35
